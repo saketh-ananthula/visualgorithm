@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Data Structure & Sorting Visualizers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Data Structure & Sorting Visualizers</h1>
+    <div class="visualizer-container">
+        <!-- Stack Visualizer -->
+        <section id="stack-section">
+            <h2>Stack Visualizer</h2>
+            <div id="stack-visualizer" class="visualizer"></div>
+            <input type="text" id="stack-input" placeholder="Enter value">
+            <button onclick="pushStack()">Push</button>
+            <button onclick="popStack()">Pop</button>
+        </section>
+
+        <!-- Queue Visualizer -->
+        <section id="queue-section">
+            <h2>Queue Visualizer</h2>
+            <div id="queue-visualizer" class="visualizer"></div>
+            <input type="text" id="queue-input" placeholder="Enter value">
+            <button onclick="enqueueQueue()">Enqueue</button>
+            <button onclick="dequeueQueue()">Dequeue</button>
+        </section>
+
+        <!-- LinkedList Visualizer -->
+        <section id="linkedlist-section">
+            <h2>LinkedList Visualizer</h2>
+            <div id="linkedlist-visualizer" class="visualizer"></div>
+            <input type="text" id="ll-input" placeholder="Enter value">
+            <button onclick="insertAtEnd()">Insert at End</button>
+            <button onclick="deleteFromFront()">Delete from Front</button>
+        </section>
+
+        <!-- Binary Tree Visualizer -->
+        <section id="tree-section">
+            <h2>Binary Tree Visualizer</h2>
+            <div id="tree-visualizer" class="tree-visualizer"></div>
+            <input type="text" id="tree-input" placeholder="Enter value">
+            <button onclick="insertTree()">Insert Node</button>
+            <button onclick="clearTree()">Clear Tree</button>
+            <div id="tree-traversal"></div>
+        </section>
+
+        <!-- Sorting Visualizer -->
+        <section id="sorting-section">
+            <h2>Sorting Visualizer</h2>
+            <div id="sort-visualizer" class="sort-visualizer"></div>
+            <input type="text" id="sort-input" placeholder="Comma separated numbers">
+            <button onclick="startSort()">Start Sorting</button>
+            <button onclick="resetSort()">Reset</button>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

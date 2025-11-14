@@ -1,0 +1,117 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    margin: 0;
+    padding: 2em;
+    color: #222;
+}
+h1 {
+    text-align: center;
+    margin-bottom: 2em;
+}
+.visualizer-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2em;
+    justify-content: center;
+}
+section {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    padding: 2em;
+    min-width: 350px;
+    flex: 1 1 350px;
+}
+.visualizer, .sort-visualizer {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    min-height: 70px;
+    margin-bottom: 1em;
+}
+.ds-item {
+    min-width: 50px;
+    height: 50px;
+    background: #75b8f7;
+    color: #fff;
+    border-radius: 6px;
+    margin-right: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.1em;
+    box-shadow: 0 0 8px rgba(117,184,247,0.13);
+    position: relative;
+}
+.ds-arrow {
+    font-size: 1.5em;
+    color: #24292e;
+    margin-right: 10px;
+    margin-left: -5px;
+}
+input[type="text"] {
+    padding: 8px;
+    font-size: 1em;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+}
+button {
+    margin-left: 10px;
+    padding: 8px 18px;
+    border: none;
+    background: #3677d1;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background .2s;
+}
+button:hover {
+    background: #205d90;
+}
+/* Tree Visualizer */
+.tree-visualizer {
+    margin-bottom: 1em;
+    min-height: 60px;
+}
+.tree-node {
+    display: inline-block;
+    padding: 8px 14px;
+    margin: 5px;
+    border-radius: 50%;
+    background: #ffd77a;
+    color: #222;
+    font-weight: bold;
+    border: 2px solid #c99a24;
+    position: relative;
+}
+.tree-links {
+    display: flex;
+    justify-content: center;
+}
+.tree-level {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 12px;
+}
+/* Sorting Visualizer */
+.bar {
+    display: inline-block;
+    margin-right: 3px;
+    background: #43bfa1;
+    width: 25px;
+    border-radius: 6px 6px 0 0;
+    text-align: center;
+    color: #fff;
+    font-weight: bold;
+    transition: height .3s, background .3s;
+}
+.bar.active {
+    background: #3677d1;
+}
+.bar.sorted {
+    background: #ffd77a;
+    color: #67674f;
+}
